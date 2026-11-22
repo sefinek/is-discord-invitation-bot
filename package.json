@@ -1,6 +1,7 @@
 {
   "name": "is-discord-invitation-bot",
   "version": "1.1.2",
+  "private": true,
   "homepage": "https://github.com/sefinek/is-discord-invitation-bot#readme",
   "bugs": {
     "url": "https://github.com/sefinek/is-discord-invitation-bot/issues"
