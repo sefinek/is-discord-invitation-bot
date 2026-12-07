@@ -24,7 +24,7 @@
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "discord-api-types": "^0.38.60",
+    "discord-api-types": "^0.38.62",
     "globals": "^17.14.0"
   }
 }
